@@ -23,7 +23,7 @@
     "canvasjs": "^1.8.3",
     "csv-parse": "^7.0.2",
     "jquery": "^3.6.0",
-    "papaparse": "^5.3.1",
+    "papaparse": "^5.7.1",
     "underscore": "^1.13.8"
   },
   "Devdependencies": {
